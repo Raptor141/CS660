@@ -1,0 +1,4 @@
+algorithm,iterations,average_time_ms,peak_memory_mb,time_requirement_met,memory_requirement_met
+quick_sort,3,309.6454333332683,0.0008544921875,True,True
+merge_sort,3,932.8954666666505,1.5260581970214844,False,True
+heap_sort,3,602.4269666666745,0.000400543212890625,False,True
